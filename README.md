@@ -1,4 +1,4 @@
-﻿# Claude Code 2.0 na prÃ¡tica
+# Claude Code 2.0 na prÃ¡tica
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,7 +6,7 @@
 </div>
 
 
-[![Claude Code na prÃ¡tica](guia/assets/banner.jpg)](https://inematds.github.io/claude-code-2/guia/)
+[![Claude Code na prÃ¡tica](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
@@ -16,9 +16,9 @@ Este guia mostra, em linguagem simples, as 13 novidades mais Ãºteis do Claude 
 
 ## ðŸ“– Guia de uso
 
-Guia completo (as 13 novidades, com prompt pronto em cada uma): **https://inematds.github.io/claude-code-2/guia/**
+Guia completo (as 13 novidades, com prompt pronto em cada uma): **https://linnoff88-dev.github.io/
 
-Curso com prÃ¡tica, em 7 aulas: **https://inematds.github.io/claude-code-2-na-pratica-v72/**
+Curso com prÃ¡tica, em 7 aulas: **https://linnoff88-dev.github.io/
 
 ## As 13 novidades
 
@@ -53,12 +53,12 @@ Legenda: ðŸ§  sessÃ£o com o Nei Â· âš™ï¸ script/timer Â· ðŸ�
 5. âš™ï¸ Traduzir EN/ES em pedaÃ§os pelo tradutor central: `python3 -I longrun/2026-11-01-claude-code-2/tools/traduz_guia.py ~/projetos/claude-code-2 en` (e `es`).
 6. âš™ï¸ Extrair os prompts: `python3 -I longrun/2026-11-01-claude-code-2/tools/extrai_prompts.py ~/projetos/claude-code-2`.
 7. ðŸ¤– Revisor independente (agente novo) â†’ corrigir â†’ nota em `~/projetos/wifi/scripts/revisor-nota.py`.
-8. âš™ï¸ Publicar: commit + push (autor inematds) â†’ GitHub Pages por Actions (`.github/workflows/pages.yml`).
-9. ðŸ§  Curso v7.2 (`claude-code-2-na-pratica-v72`), explicavideo 16:9 + 9:16, rtex 9:16 â†’ lives4, INEMA.CCODE, metritds e portal inema.club.
+8. âš™ï¸ Publicar: commit + push (autor linnoff88-dev) â†’ GitHub Pages por Actions (`.github/workflows/pages.yml`).
+9. ðŸ§  Curso v7.2 (`claude-code-2-na-pratica-v72`), explicavideo 16:9 + 9:16, rtex 9:16 â†’ lives4, ARCKHÉ.CCODE, metritds e portal ARCKHÉ AI.
 
 ## LicenÃ§a
 
-ConteÃºdo aberto e gratuito Â· [INEMA.CLUB](https://inema.club)
+ConteÃºdo aberto e gratuito Â· [ARCKHÉ AI](https://ARCKHÉ AI)
 
 ---
 
