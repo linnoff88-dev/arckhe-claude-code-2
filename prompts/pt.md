@@ -1,21 +1,21 @@
-﻿# Os 13 prompts do guia Claude Code 2.0 na prÃ¡tica
+?# Os 13 prompts do guia Claude Code 2.0 na prática
 
 Copie, cole no Claude e troque os nomes pelos seus. Guia completo: https://linnoff88-dev.github.io/
 
-## 01. SeÃ§Ãµes por projeto
+## 01. Seções por projeto
 
 ```text
 Organize esta pasta para o meu curso "Planilhas com IA".
-Crie uma lista de tarefas desta semana: roteiro da aula 1 (salve em aula-1/roteiro.md), 5 exercÃ­cios e 1 post de divulgaÃ§Ã£o.
-VÃ¡ marcando cada item quando terminar.
+Crie uma lista de tarefas desta semana: roteiro da aula 1 (salve em aula-1/roteiro.md), 5 exercícios e 1 post de divulgaçêo.
+Vá marcando cada item quando terminar.
 Salve tudo numa pasta chamada "aula-1".
-Pergunte antes de mudar ou apagar qualquer arquivo que jÃ¡ esteja aqui.
+Pergunte antes de mudar ou apagar qualquer arquivo que já esteja aqui.
 ```
 
 ## 02. Side chat
 
 ```text
-Qual Ã© um sinÃ´nimo curto para "impressionante" que funcione num tÃ­tulo de vÃ­deo?
+Qual é um sinônimo curto para "impressionante" que funcione num título de vídeo?
 ```
 
 ## 03. Split view
@@ -23,7 +23,7 @@ Qual Ã© um sinÃ´nimo curto para "impressionante" que funcione num tÃ­tulo 
 ```text
 Escreva o post da comunidade desta semana a partir do roteiro em aula-1/roteiro.md.
 120 palavras, palavras simples, e uma pergunta no fim para as pessoas responderem.
-NÃ£o publique. Me mostre o rascunho.
+Nêo publique. Me mostre o rascunho.
 ```
 
 ## 04. Ajudantes (subagentes)
@@ -34,25 +34,25 @@ Transforme a aula 1 (aula-1/roteiro.md) em:
 2. 5 ideias de cortes curtos com a minutagem
 3. 3 posts curtos para redes sociais
 4. Um post para a comunidade
-Use um subagente para cada item. Cada um faz sÃ³ a sua parte e devolve o resultado.
-No fim, confira os quatro, corrija o que nÃ£o bater e me dÃª um resumo curto.
+Use um subagente para cada item. Cada um faz só a sua parte e devolve o resultado.
+No fim, confira os quatro, corrija o que nêo bater e me dê um resumo curto.
 ```
 
 ## 05. Computer use em segundo plano
 
 ```text
 Use o computer use (no Mac, em segundo plano, sem tomar a minha tela).
-Organize os prints que estÃ£o na minha Ãrea de Trabalho em uma pasta por mÃªs, dentro de "Prints".
-NÃ£o apague nada.
-Me avise quando terminar e quantos arquivos vocÃª moveu.
+Organize os prints que estêo na minha Área de Trabalho em uma pasta por mês, dentro de "Prints".
+Nêo apague nada.
+Me avise quando terminar e quantos arquivos você moveu.
 ```
 
 ## 06. Projects na nuvem
 
 ```text
-Pesquise o que mudou nas ferramentas de IA para criar vÃ­deo nos Ãºltimos 30 dias.
+Pesquise o que mudou nas ferramentas de IA para criar vídeo nos últimos 30 dias.
 Liste 5 novidades, com o link da fonte de cada uma.
-Depois escreva 3 ideias de tÃ­tulo para um vÃ­deo sobre isso, cada uma com menos de 60 caracteres.
+Depois escreva 3 ideias de título para um vídeo sobre isso, cada uma com menos de 60 caracteres.
 Salve tudo em pesquisa.md.
 ```
 
@@ -65,16 +65,16 @@ Salve tudo em pesquisa.md.
 ## 08. Navegador embutido
 
 ```text
-Abra no navegador o painel do meu canal no YouTube. JÃ¡ estou logado.
-Ache o vÃ­deo mais recente e leia a pÃ¡gina dele.
-FaÃ§a 5 ideias de cortes com a minutagem, uma descriÃ§Ã£o nova e um post para a comunidade.
-NÃ£o publique nem altere nada no site.
+Abra no navegador o painel do meu canal no YouTube. Já estou logado.
+Ache o vídeo mais recente e leia a página dele.
+Faça 5 ideias de cortes com a minutagem, uma descriçêo nova e um post para a comunidade.
+Nêo publique nem altere nada no site.
 ```
 
-## 09. Slides, designs e painÃ©is
+## 09. Slides, designs e painéis
 
 ```text
-FaÃ§a uma apresentaÃ§Ã£o de 7 slides resumindo a aula 1 (aula-1/roteiro.md).
+Faça uma apresentaçêo de 7 slides resumindo a aula 1 (aula-1/roteiro.md).
 Uma ideia por slide, letras grandes, preto e amarelo.
 A melhor frase da aula vai no slide 1.
 ```
@@ -82,8 +82,8 @@ A melhor frase da aula vai no slide 1.
 ## 10. Docs compartilhados
 
 ```text
-Crie um doc para controlar os convidados das lives deste mÃªs.
-Uma tabela com: nome, tema, data e situaÃ§Ã£o (convidado, confirmado, gravado).
+Crie um doc para controlar os convidados das lives deste mês.
+Uma tabela com: nome, tema, data e situaçêo (convidado, confirmado, gravado).
 Deixe pronto para eu compartilhar com a equipe.
 ```
 
@@ -97,16 +97,16 @@ Deixe pronto para eu compartilhar com a equipe.
 
 ```text
 Quero instalar este mod do Claude Code: [cole o link do GitHub]
-Antes de instalar, leia o cÃ³digo e rode claude plugin validate na pasta dele.
+Antes de instalar, leia o código e rode claude plugin validate na pasta dele.
 Me diga em palavras simples o que ele pode acessar: meus arquivos, comandos, a internet.
 Se estiver seguro, instale e me diga como desligar.
-Sem link? EntÃ£o crie um mod pequeno: [diga o que quer ver, ex.: uma barra mostrando quanto da conversa jÃ¡ foi usado].
+Sem link? Entêo crie um mod pequeno: [diga o que quer ver, ex.: uma barra mostrando quanto da conversa já foi usado].
 ```
 
 ## 13. Claude Duet
 
 ```text
-Toda manhÃ£, olhe o meu trabalho do curso e do canal no Claude.
+Toda manhê, olhe o meu trabalho do curso e do canal no Claude.
 Me traga a tarefa que mais vai poupar tempo hoje.
-FaÃ§a o rascunho e me pergunte antes de enviar, publicar ou apagar qualquer coisa.
+Faça o rascunho e me pergunte antes de enviar, publicar ou apagar qualquer coisa.
 ```
