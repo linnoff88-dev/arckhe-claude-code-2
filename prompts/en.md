@@ -1,6 +1,6 @@
 ﻿# The 13 prompts from the Claude Code 2.0 in practice guide
 
-Copy, paste into Claude and swap the names for yours. Full guide: https://linnoff88-dev.github.io/
+Copy, paste into Claude and swap the names for yours. Full guide: https://linnoff88-dev.github.io/arckhe-claude-code-2/
 
 ## 01. Sections by project
 

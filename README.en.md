@@ -1,6 +1,6 @@
 # Claude Code 2.0 in Practice
 
-[![Claude Code in Practice](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Claude Code in Practice](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code-2/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
@@ -10,9 +10,9 @@ This guide explains, in plain language, the 13 most useful new features in Claud
 
 ## ðŸ“– User guide
 
-Complete guide (all 13 features, each with a ready-to-use prompt): **https://linnoff88-dev.github.io/
+Complete guide (all 13 features, each with a ready-to-use prompt): **https://linnoff88-dev.github.io/arckhe-claude-code-2/
 
-Course with hands-on practice, in 7 lessons: **https://linnoff88-dev.github.io/
+Course with hands-on practice, in 7 lessons: **https://linnoff88-dev.github.io/arckhe-claude-code-2/
 
 ## The 13 new features
 
@@ -41,11 +41,11 @@ The 13 prompts in plain text, ready to copy: [`prompts/`](prompts/) (PT, EN, ES)
 Key: ðŸ§  session with Nei Â· âš™ï¸ script/timer Â· ðŸ¤– `claude -p` / subagent
 
 1. ðŸ§  Neiâ€™s request + source material (kept local only, in `origem/`, outside git).
-2. ðŸ¤– Check every claim against the official documentation â†’ `longrun/2026-11-01-claude-code-2/FATOS.md` (wifi repo).
-3. âš™ï¸ Cover and banners made with Codex: `longrun/2026-11-01-claude-code-2/gera-imagens.sh`.
+2. ðŸ¤– Check every claim against the official documentation â†’ `longrun/2026-11-01-arckhe-claude-code-2/FATOS.md` (wifi repo).
+3. âš™ï¸ Cover and banners made with Codex: `longrun/2026-11-01-arckhe-claude-code-2/gera-imagens.sh`.
 4. ðŸ§  Write the PT guide in `guia/index.html` (13 rewritten cards, original examples, no source cited).
-5. âš™ï¸ Translate EN/ES in chunks with the central translator: `python3 -I longrun/2026-11-01-claude-code-2/tools/traduz_guia.py ~/projetos/claude-code-2 en` (and `es`).
-6. âš™ï¸ Extract the prompts: `python3 -I longrun/2026-11-01-claude-code-2/tools/extrai_prompts.py ~/projetos/claude-code-2`.
+5. âš™ï¸ Translate EN/ES in chunks with the central translator: `python3 -I longrun/2026-11-01-arckhe-claude-code-2/tools/traduz_guia.py ~/projetos/claude-code-2 en` (and `es`).
+6. âš™ï¸ Extract the prompts: `python3 -I longrun/2026-11-01-arckhe-claude-code-2/tools/extrai_prompts.py ~/projetos/claude-code-2`.
 7. ðŸ¤– Independent reviewer (new agent) â†’ make corrections â†’ score in `~/projetos/wifi/scripts/revisor-nota.py`.
 8. âš™ï¸ Publish: commit + push (linnoff88-dev author) â†’ GitHub Pages via Actions (`.github/workflows/pages.yml`).
 9. ðŸ§  v7.2 course (`claude-code-2-na-pratica-v72`), 16:9 + 9:16 explainer video, 9:16 rtex â†’ lives4, ARCKHÉ.CCODE, metritds, and the ARCKHÉ AI portal.

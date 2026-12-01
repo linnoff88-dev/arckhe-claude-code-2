@@ -1,6 +1,6 @@
 ?# Los 13 prompts de la guía Claude Code 2.0 en la práctica
 
-Copia, pega en Claude y cambia los nombres por los tuyos. Guía completa: https://linnoff88-dev.github.io/
+Copia, pega en Claude y cambia los nombres por los tuyos. Guía completa: https://linnoff88-dev.github.io/arckhe-claude-code-2/
 
 ## 01. Secciones por proyecto
 

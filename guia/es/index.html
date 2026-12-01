@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude Code 2.0 en la prêÂ¡ctica ê¢â¬â 13 novedades con un prompt listo</title>
 <meta name="description" content="Las 13 novedades de Claude Code explicadas para quienes no programan: quêÂ© son, cêÂ³mo activarlas, quêÂ© evitar y un prompt listo para copiar para cada una.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-claude-code-2/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-claude-code-2/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-claude-code-2/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -109,7 +110,7 @@
   .idx b{color:var(--amb);font-size:.8rem}
   .nov{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;margin-bottom:22px;scroll-margin-top:80px}
   .nov .top{display:flex;gap:14px;align-items:flex-start;margin-bottom:10px}
-  .nov .n{flex:0 0 46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.1rem;display:flex;align-items:center;justify-content:center}
+  .nov .n{flex:0 0 46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.1rem;display:flex;align-items:center;justify-content:center}
   .nov h3{font-size:1.3rem}
   .nov .tag{color:var(--mut);margin:.3em 0 0}
   .nov .cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
@@ -123,7 +124,7 @@
   .warn{margin-top:14px;border-left:3px solid var(--amb);background:rgba(226,162,59,.08);padding:10px 14px;border-radius:0 10px 10px 0;font-size:.93rem}
   .pbox{position:relative;margin-top:16px}
   .pbox pre{white-space:pre-wrap;margin:0;padding-right:92px}
-  .cp{position:absolute;top:10px;right:10px;background:var(--amb);color:#1a1206;border:none;border-radius:8px;padding:.35em .8em;font-family:Sora;font-weight:600;font-size:.8rem;cursor:pointer}
+  .cp{position:absolute;top:10px;right:10px;background:var(--amb);color:#0a0a14;border:none;border-radius:8px;padding:.35em .8em;font-family:Sora;font-weight:600;font-size:.8rem;cursor:pointer}
   table.av{width:100%;border-collapse:collapse;font-size:.93rem}
   table.av th,table.av td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
   table.av th{font-family:Sora;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
@@ -147,7 +148,7 @@
     <a class="sec" href="#onde">DêÂ³nde funciona</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/claude-code-2" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-claude-code-2" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -160,10 +161,10 @@
       <p class="lead">QuêÂ© hace cada novedad, cêÂ³mo activarla y un prompt listo para copiar. Sin programar.</p>
       <div class="cta">
         <a class="btn" href="#guia">Ver las 13 novedades</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/claude-code-2/tree/main/prompts" target="_blank" rel="noopener">Descargar los prompts</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-claude-code-2/tree/main/prompts" target="_blank" rel="noopener">Descargar los prompts</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner de Claude Code en la prêÂ¡ctica: 13 novedades, un prompt listo para cada una"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner de Claude Code en la prêÂ¡ctica: 13 novedades, un prompt listo para cada una"></figure>
   </div>
 </header>
 
@@ -176,7 +177,7 @@
   <span class="chip">QuêÂ© es</span>
   <h2>Una pêÂ¡gina para consultar, probar y compartir</h2>
   <p class="sub">êÂ«Claude Code 2.0êÂ» es el apodo que muchas personas le dieron al paquete de novedades de las versiones 2.1.x de Claude Code (no es el antiguo modelo Claude 2). AquêÂ­ encontrarêÂ¡s lo que cambiêÂ³, verificado en la documentaciêÂ³n oficial el 1 de noviembre de 2026.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Las novedades de Claude Code en tarjetas: Side chat, Split view, Computer use, Projects, Remote Control y mods" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Las novedades de Claude Code en tarjetas: Side chat, Split view, Computer use, Projects, Remote Control y mods" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>ê°Å¸Å½Â¯ Una novedad a la vez</h3><p>Cada tarjeta presenta el problema que resuelve, los pasos para activarla y quêÂ© debes evitar. Pruebas una y despuêÂ©s la siguiente.</p></div>
     <div class="card"><h3>ê°Å¸ââ¹ Prompt listo</h3><p>Cada tarjeta termina con un prompt de ejemplo. Haz clic en Copiar, pêÂ©galo en Claude y cambia los nombres por los tuyos.</p></div>
@@ -261,7 +262,7 @@ No la publiques. MuêÂ©strame el borrador.</pre></div>
     <p>Le das un trabajo grande a una conversaciêÂ³n. Esta abre asistentes (subagentes); cada uno hace una parte en su propio contexto y devuelve un resumen. La conversaciêÂ³n principal revisa y reêÂºne todo. Mucha gente llama a esto êÂ«sesiones anidadasêÂ», pero el nombre oficial es subagente.</p>
     <div class="cols">
       <div><h4>CêÂ³mo usarlo</h4><ol><li>Abre una sesiêÂ³n en la carpeta del proyecto.</li><li>Asigna todo el trabajo, dividido en partes.</li><li>Pide un asistente por cada parte y una revisiêÂ³n al final.</li></ol></div>
-      <div><h4>êÂ¿Consume mêÂ¡s?</h4><p class="mut" style="margin:0">SêÂ­. Cada asistente consume parte de tu lêÂ­mite. Empieza con 2 o 3. Para coordinar varias sesiones de verdad, consulta el curso <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Claude como gestor de agentes</a> (en portuguêÂ©s).</p></div>
+      <div><h4>êÂ¿Consume mêÂ¡s?</h4><p class="mut" style="margin:0">SêÂ­. Cada asistente consume parte de tu lêÂ­mite. Empieza con 2 o 3. Para coordinar varias sesiones de verdad, consulta el curso <a href="https://linnoff88-dev.github.io/arckhe-claude-code-2/ target="_blank" rel="noopener">Claude como gestor de agentes</a> (en portuguêÂ©s).</p></div>
     </div>
     <div class="dd"><div class="no"><b>ê¢Åâ¢ Evita</b><br>Abrir 20 asistentes y dejar que trabajen solos.</div><div class="yes"><b>ê¢Åâ Hazlo</b><br>Empieza con 2 o 3 y revisa el consumo.</div></div>
     <div class="pbox"><button class="cp">Copiar</button><pre>Convierte la clase 1 (clase-1/guion.md) en:
@@ -421,14 +422,14 @@ Prepara un borrador y pregêÂºntame antes de enviar, publicar o borrar cualq
     <tr><td>Claude Duet</td><td>Solo EE. UU.</td><td>Vista previa con lista de espera</td></tr>
   </table></div>
   <p class="sub" style="margin-top:26px">êÂ¿Prefieres verlo antes? El video de 3 minutos con las 13 novedades: <a href="https://www.youtube.com/watch?v=-0c8o2AH2a8" target="_blank" rel="noopener">versiêÂ³n horizontal</a> êÂ· <a href="https://youtube.com/shorts/5gygyH9WweU" target="_blank" rel="noopener">versiêÂ³n vertical</a> (en portuguêÂ©s).</p>
-  <p class="sub" style="margin-top:26px">Empieza por una. Cuando marque una diferencia en tu dêÂ­a, sigue con la prêÂ³xima. Todos los prompts de esta guêÂ­a estêÂ¡n en texto en la carpeta <a href="https://github.com/linnoff88-dev/claude-code-2/tree/main/prompts" target="_blank" rel="noopener">prompts/</a>, y el curso completo, con 7 clases y prêÂ¡ctica, estêÂ¡ en <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Claude Code 2.0 en la prêÂ¡ctica</a> (ARCKHê AI).</p>
+  <p class="sub" style="margin-top:26px">Empieza por una. Cuando marque una diferencia en tu dêÂ­a, sigue con la prêÂ³xima. Todos los prompts de esta guêÂ­a estêÂ¡n en texto en la carpeta <a href="https://github.com/linnoff88-dev/arckhe-claude-code-2/tree/main/prompts" target="_blank" rel="noopener">prompts/</a>, y el curso completo, con 7 clases y prêÂ¡ctica, estêÂ¡ en <a href="https://linnoff88-dev.github.io/arckhe-claude-code-2/ target="_blank" rel="noopener">Claude Code 2.0 en la prêÂ¡ctica</a> (ARCKHê AI).</p>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Claude Code</div><div class="pill">13 novedades</div><div class="pill">Prompts listos</div>
     <p style="margin-top:18px">Claude Code 2.0 en la prêÂ¡ctica êÂ· verificado el 1 de noviembre de 2026 êÂ·
-      <a href="https://github.com/linnoff88-dev/claude-code-2">linnoff88-dev/claude-code-2</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-claude-code-2">linnoff88-dev/claude-code-2</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>

@@ -1,6 +1,6 @@
 # Claude Code 2.0 en la prêÂ¡ctica
 
-[![Claude Code en la prêÂ¡ctica](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Claude Code en la prêÂ¡ctica](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code-2/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -10,9 +10,9 @@ Esta guêÂ­a presenta, en lenguaje sencillo, las 13 novedades mêÂ¡s ê�
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (las 13 novedades, cada una con un prompt listo): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (las 13 novedades, cada una con un prompt listo): **https://linnoff88-dev.github.io/arckhe-claude-code-2/
 
-Curso prêÂ¡ctico, en 7 lecciones: **https://linnoff88-dev.github.io/
+Curso prêÂ¡ctico, en 7 lecciones: **https://linnoff88-dev.github.io/arckhe-claude-code-2/
 
 ## Las 13 novedades
 
@@ -41,11 +41,11 @@ Los 13 prompts en texto sin formato, listos para copiar: [`prompts/`](prompts/) 
 Leyenda: ê°Å¸Â§Â  sesiêÂ³n con Nei êÂ· ê¢Å¡â¢ê¯Â¸Â script/temporizador êÂ· ê°Å¸Â¤â `claude -p` / subagente
 
 1. ê°Å¸Â§Â  Pedido de Nei + contenido de origen (se queda solo en local, en `origem/`, fuera de git).
-2. ê°Å¸Â¤â Verificar cada afirmaciêÂ³n en la documentaciêÂ³n oficial ê¢â â `longrun/2026-11-01-claude-code-2/FATOS.md` (repo wifi).
-3. ê¢Å¡â¢ê¯Â¸Â Portada y banners con Codex: `longrun/2026-11-01-claude-code-2/gera-imagens.sh`.
+2. ê°Å¸Â¤â Verificar cada afirmaciêÂ³n en la documentaciêÂ³n oficial ê¢â â `longrun/2026-11-01-arckhe-claude-code-2/FATOS.md` (repo wifi).
+3. ê¢Å¡â¢ê¯Â¸Â Portada y banners con Codex: `longrun/2026-11-01-arckhe-claude-code-2/gera-imagens.sh`.
 4. ê°Å¸Â§Â  Escribir la guêÂ­a PT en `guia/index.html` (13 tarjetas reescritas, ejemplos propios, sin citar la fuente).
-5. ê¢Å¡â¢ê¯Â¸Â Traducir EN/ES por partes con el traductor central: `python3 -I longrun/2026-11-01-claude-code-2/tools/traduz_guia.py ~/projetos/claude-code-2 en` (y `es`).
-6. ê¢Å¡â¢ê¯Â¸Â Extraer los prompts: `python3 -I longrun/2026-11-01-claude-code-2/tools/extrai_prompts.py ~/projetos/claude-code-2`.
+5. ê¢Å¡â¢ê¯Â¸Â Traducir EN/ES por partes con el traductor central: `python3 -I longrun/2026-11-01-arckhe-claude-code-2/tools/traduz_guia.py ~/projetos/claude-code-2 en` (y `es`).
+6. ê¢Å¡â¢ê¯Â¸Â Extraer los prompts: `python3 -I longrun/2026-11-01-arckhe-claude-code-2/tools/extrai_prompts.py ~/projetos/claude-code-2`.
 7. ê°Å¸Â¤â Revisor independiente (agente nuevo) ê¢â â corregir ê¢â â calificaciêÂ³n en `~/projetos/wifi/scripts/revisor-nota.py`.
 8. ê¢Å¡â¢ê¯Â¸Â Publicar: commit + push (autor linnoff88-dev) ê¢â â GitHub Pages mediante Actions (`.github/workflows/pages.yml`).
 9. ê°Å¸Â§Â  Curso v7.2 (`claude-code-2-na-pratica-v72`), explicavideo 16:9 + 9:16, rtex 9:16 ê¢â â lives4, ARCKHê.CCODE, metritds y portal ARCKHê AI.
