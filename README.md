@@ -1,6 +1,6 @@
 # Claude Code 2.0 na prática
 
-[![Claude Code na prática](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/)
+[![Claude Code na prática](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -52,4 +52,4 @@ Legenda: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p` / sub
 
 ## Licença
 
-Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-code-2)
+Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/index.html)
