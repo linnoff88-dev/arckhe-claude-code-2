@@ -48,8 +48,8 @@ Leyenda: ê°Å¸Â§Â  sesiêÂ³n con Nei êÂ· ê¢Å¡â¢ê¯Â¸�
 6. ê¢Å¡â¢ê¯Â¸Â Extraer los prompts: `python3 -I longrun/2026-11-01-arckhe-claude-code-2/tools/extrai_prompts.py ~/projetos/claude-code-2`.
 7. ê°Å¸Â¤â Revisor independiente (agente nuevo) ê¢â â corregir ê¢â â calificaciêÂ³n en `~/projetos/wifi/scripts/revisor-nota.py`.
 8. ê¢Å¡â¢ê¯Â¸Â Publicar: commit + push (autor linnoff88-dev) ê¢â â GitHub Pages mediante Actions (`.github/workflows/pages.yml`).
-9. ê°Å¸Â§Â  Curso v7.2 (`claude-code-2-na-pratica-v72`), explicavideo 16:9 + 9:16, rtex 9:16 ê¢â â lives4, ARCKHê.CCODE, metritds y portal ARCKHê AI.
+9. ê°Å¸Â§Â  Curso v7.2 (`claude-code-2-na-pratica-v72`), explicavideo 16:9 + 9:16, rtex 9:16 ê¢â â lives4, ARCKHÉ.CCODE, metritds y portal ARCKHÉ AI.
 
 ## Licencia
 
-Contenido abierto y gratuito êÂ· [ARCKHê AI](https://ARCKHê AI)
+Contenido abierto y gratuito êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
