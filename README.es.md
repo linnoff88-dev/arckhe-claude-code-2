@@ -52,4 +52,4 @@ Leyenda: ê°Å¸Â§Â  sesiêÂ³n con Nei êÂ· ê¢Å¡â¢ê¯Â¸�
 
 ## Licencia
 
-Contenido abierto y gratuito êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
+Contenido abierto y gratuito êÂ· [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)

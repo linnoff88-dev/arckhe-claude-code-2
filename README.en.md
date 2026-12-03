@@ -52,4 +52,4 @@ Key: ðŸ§  session with Nei Â· âš™ï¸ script/timer Â· ðŸ¤– `c
 
 ## License
 
-Open and free content Â· [ARCKHÉ AI](https://ARCKHÉ AI)
+Open and free content Â· [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
