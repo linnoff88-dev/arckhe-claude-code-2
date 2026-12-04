@@ -6,7 +6,7 @@ Copie, cole no Claude e troque os nomes pelos seus. Guia completo: https://linno
 
 ```text
 Organize esta pasta para o meu curso "Planilhas com IA".
-Crie uma lista de tarefas desta semana: roteiro da aula 1 (salve em aula-1/roteiro.md), 5 exercícios e 1 post de divulgaçêo.
+Crie uma lista de tarefas desta semana: roteiro da aula 1 (salve em aula-1/roteiro.md), 5 exercícios e 1 post de divulgação.
 Vá marcando cada item quando terminar.
 Salve tudo numa pasta chamada "aula-1".
 Pergunte antes de mudar ou apagar qualquer arquivo que já esteja aqui.
@@ -23,7 +23,7 @@ Qual é um sinônimo curto para "impressionante" que funcione num título de ví
 ```text
 Escreva o post da comunidade desta semana a partir do roteiro em aula-1/roteiro.md.
 120 palavras, palavras simples, e uma pergunta no fim para as pessoas responderem.
-Nêo publique. Me mostre o rascunho.
+Não publique. Me mostre o rascunho.
 ```
 
 ## 04. Ajudantes (subagentes)
@@ -35,15 +35,15 @@ Transforme a aula 1 (aula-1/roteiro.md) em:
 3. 3 posts curtos para redes sociais
 4. Um post para a comunidade
 Use um subagente para cada item. Cada um faz só a sua parte e devolve o resultado.
-No fim, confira os quatro, corrija o que nêo bater e me dê um resumo curto.
+No fim, confira os quatro, corrija o que não bater e me dê um resumo curto.
 ```
 
 ## 05. Computer use em segundo plano
 
 ```text
 Use o computer use (no Mac, em segundo plano, sem tomar a minha tela).
-Organize os prints que estêo na minha Área de Trabalho em uma pasta por mês, dentro de "Prints".
-Nêo apague nada.
+Organize os prints que estão na minha Área de Trabalho em uma pasta por mês, dentro de "Prints".
+Não apague nada.
 Me avise quando terminar e quantos arquivos você moveu.
 ```
 
@@ -67,14 +67,14 @@ Salve tudo em pesquisa.md.
 ```text
 Abra no navegador o painel do meu canal no YouTube. Já estou logado.
 Ache o vídeo mais recente e leia a página dele.
-Faça 5 ideias de cortes com a minutagem, uma descriçêo nova e um post para a comunidade.
-Nêo publique nem altere nada no site.
+Faça 5 ideias de cortes com a minutagem, uma descrição nova e um post para a comunidade.
+Não publique nem altere nada no site.
 ```
 
 ## 09. Slides, designs e painéis
 
 ```text
-Faça uma apresentaçêo de 7 slides resumindo a aula 1 (aula-1/roteiro.md).
+Faça uma apresentação de 7 slides resumindo a aula 1 (aula-1/roteiro.md).
 Uma ideia por slide, letras grandes, preto e amarelo.
 A melhor frase da aula vai no slide 1.
 ```
@@ -83,7 +83,7 @@ A melhor frase da aula vai no slide 1.
 
 ```text
 Crie um doc para controlar os convidados das lives deste mês.
-Uma tabela com: nome, tema, data e situaçêo (convidado, confirmado, gravado).
+Uma tabela com: nome, tema, data e situação (convidado, confirmado, gravado).
 Deixe pronto para eu compartilhar com a equipe.
 ```
 
@@ -100,7 +100,7 @@ Quero instalar este mod do Claude Code: [cole o link do GitHub]
 Antes de instalar, leia o código e rode claude plugin validate na pasta dele.
 Me diga em palavras simples o que ele pode acessar: meus arquivos, comandos, a internet.
 Se estiver seguro, instale e me diga como desligar.
-Sem link? Entêo crie um mod pequeno: [diga o que quer ver, ex.: uma barra mostrando quanto da conversa já foi usado].
+Sem link? Então crie um mod pequeno: [diga o que quer ver, ex.: uma barra mostrando quanto da conversa já foi usado].
 ```
 
 ## 13. Claude Duet
