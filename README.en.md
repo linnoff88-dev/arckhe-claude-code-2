@@ -1,6 +1,6 @@
 # Claude Code 2.0 in Practice
 
-[![Claude Code in Practice](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code-2/
+[![Claude Code in Practice](https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/)](https://linnoff88-dev.github.io/arckhe-claude-code-2/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
