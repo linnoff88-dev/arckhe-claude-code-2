@@ -1,6 +1,6 @@
 # Claude Code 2.0 en la práctica
 
-[![Claude Code en la práctica](guia/assets/banner-es.jpg)](https://inematds.github.io/claude-code-2/guia/es/)
+[![Claude Code en la práctica](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,9 +10,9 @@ Esta guía presenta, en lenguaje sencillo, las 13 novedades más útiles de Clau
 
 ## 📖 Guía de uso
 
-Guía completa (las 13 novedades, cada una con un prompt listo): **https://inematds.github.io/claude-code-2/guia/es/**
+Guía completa (las 13 novedades, cada una con un prompt listo): **https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/es/**
 
-Curso práctico, en 7 lecciones: **https://inematds.github.io/claude-code-2-na-pratica-v72/es/**
+Curso práctico, en 7 lecciones: **https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/es/**
 
 ## Las 13 novedades
 
