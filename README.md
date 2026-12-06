@@ -48,7 +48,7 @@ Legenda: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p` / sub
 6. ⚙️ Extrair os prompts: `python3 -I longrun/2026-11-01-claude-code-2/tools/extrai_prompts.py ~/projetos/claude-code-2`.
 7. 🤖 Revisor independente (agente novo) → corrigir → nota em `~/projetos/wifi/scripts/revisor-nota.py`.
 8. ⚙️ Publicar: commit + push (autor linnoff88-dev) → GitHub Pages por Actions (`.github/workflows/pages.yml`).
-9. 🧠 Curso v7.2 (`claude-code-2-na-pratica-v72`), explicavideo 16:9 + 9:16, rtex 9:16 → lives4, ARCKHÉ AI.CCODE, metritds e portal https://linnoff88-dev.github.io/arckhe-claude-code-2.
+9. 🧠 Curso v7.2 (`claude-code-2-na-pratica-v72`), explicavideo 16:9 + 9:16, rtex 9:16 → lives4, ARCKHÉ AI.CCODE, metritds e portal https://linnoff88-dev.github.io/arckhe-claude-code-2/
 
 ## Licença
 

@@ -52,4 +52,4 @@ Leyenda: 🧠 sesión con Nei · ⚙️ script/temporizador · 🤖 `claude -p` 
 
 ## Licencia
 
-Contenido abierto y gratuito · [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-claude-code-2)
+Contenido abierto y gratuito · [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-claude-code-2/)
