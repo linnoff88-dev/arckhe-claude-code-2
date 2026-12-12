@@ -1,6 +1,6 @@
-﻿# The 13 prompts from the Claude Code 2.0 in practice guide
+# The 13 prompts from the Claude Code 2.0 in practice guide
 
-Copy, paste into Claude and swap the names for yours. Full guide: https://linnoff88-dev.github.io/arckhe-claude-code-2/
+Copy, paste into Claude and swap the names for yours. Full guide: https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/en/
 
 ## 01. Sections by project
 
@@ -15,7 +15,7 @@ Ask before changing or deleting any files that are already here.
 ## 02. Side chat
 
 ```text
-Whatâ€™s a short synonym for â€œimpressiveâ€ that works in a video title?
+What’s a short synonym for “impressive” that works in a video title?
 ```
 
 ## 03. Split view
@@ -35,7 +35,7 @@ Turn lesson 1 (lesson-1/script.md) into:
 3. 3 short social media posts
 4. A community post
 Use one subagent for each item. Each one handles only its part and returns the result.
-At the end, review all four, fix anything that doesnâ€™t match, and give me a short summary.
+At the end, review all four, fix anything that doesn’t match, and give me a short summary.
 ```
 
 ## 05. Background computer use
@@ -43,8 +43,8 @@ At the end, review all four, fix anything that doesnâ€™t match, and give me
 ```text
 Use computer use (on Mac, in the background, without taking over my screen).
 Organize the screenshots on my Desktop into a folder for each month, inside "Screenshots".
-Donâ€™t delete anything.
-Let me know when youâ€™re done and how many files you moved.
+Don’t delete anything.
+Let me know when you’re done and how many files you moved.
 ```
 
 ## 06. Projects in the cloud
@@ -76,7 +76,7 @@ Don't publish or change anything on the site.
 ```text
 Create a 7-slide presentation summarizing lesson 1 (lesson-1/script.md).
 One idea per slide, large text, black and yellow.
-Put the lessonâ€™s best line on slide 1.
+Put the lesson’s best line on slide 1.
 ```
 
 ## 10. Shared docs

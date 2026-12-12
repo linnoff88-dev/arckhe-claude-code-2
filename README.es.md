@@ -1,6 +1,6 @@
 # Claude Code 2.0 en la práctica
 
-[![Claude Code en la práctica](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/es/)
+[![Claude Code en la práctica](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ Esta guía presenta, en lenguaje sencillo, las 13 novedades más útiles de Clau
 
 Guía completa (las 13 novedades, cada una con un prompt listo): **https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/es/**
 
-Curso práctico, en 7 lecciones: **https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/es/**
+Curso práctico, en 7 lecciones: **https://linnoff88-dev.github.io/arckhe-claude-code-2/arckhe-claude-code-2-na-pratica-v72/es/**
 
 ## Las 13 novedades
 
@@ -48,8 +48,8 @@ Leyenda: 🧠 sesión con Nei · ⚙️ script/temporizador · 🤖 `claude -p` 
 6. ⚙️ Extraer los prompts: `python3 -I longrun/2026-11-01-claude-code-2/tools/extrai_prompts.py ~/projetos/claude-code-2`.
 7. 🤖 Revisor independiente (agente nuevo) → corregir → calificación en `~/projetos/wifi/scripts/revisor-nota.py`.
 8. ⚙️ Publicar: commit + push (autor linnoff88-dev) → GitHub Pages mediante Actions (`.github/workflows/pages.yml`).
-9. 🧠 Curso v7.2 (`claude-code-2-na-pratica-v72`), explicavideo 16:9 + 9:16, rtex 9:16 → lives4, ARCKHÉ AI.CCODE, metritds y portal linnoff88-dev.github.io/arckhe-claude-code-2.
+9. 🧠 Curso v7.2 (`claude-code-2-na-pratica-v72`), explicavideo 16:9 + 9:16, rtex 9:16 → lives4, ARCKHÉ AI.CCODE, metritds y portal https://linnoff88-dev.github.io/arckhe-claude-code-2/arckhe-claude-code-2.
 
 ## Licencia
 
-Contenido abierto y gratuito · [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-claude-code-2/)
+Contenido abierto y gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-code-2/)
